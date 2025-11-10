@@ -1,0 +1,13 @@
+CREATE DATABASE IF NOT EXISTS user_system;
+
+USE user_system;
+
+CREATE TABLE IF NOT EXISTS users (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    username VARCHAR(255) NOT NULL UNIQUE,
+    password VARCHAR(255) NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+INSERT INTO users (username, password)
+VALUES ('user', '$2y$10$7kQOYVjXMfi1wThWJddLtCYoJmj4ssDtp61WnmpfIsCNb5t.MI0dy'); 
